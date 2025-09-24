@@ -1,0 +1,39 @@
+.left-bar {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0 ;
+    align-items: center;
+    justify-content: space-between;
+    width: 72px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    padding: 16px 0;
+    border-right: 1px solid #e9e9e9;
+    box-sizing: border-box;
+}
+
+.menu-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.menu-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-icon:hover {
+    background-color: #fafafa;
+    border-radius: 16px;
+}
+
+.logo {
+    width: 24px;
+    height: 24px;
+}

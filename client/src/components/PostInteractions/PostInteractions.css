@@ -1,0 +1,36 @@
+.post-interactions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.interaction-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.post-interactions button {
+  background-color: #e60023;
+  font-size: 16px;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 12px 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.post-icon {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+}
+
+.post-icon:hover {
+  background-color: #f9f9f9;
+  border-radius: 16px;
+}
+

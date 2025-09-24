@@ -1,0 +1,34 @@
+.collections {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 16px;
+}
+
+.collection {
+  cursor: pointer;
+}
+
+.collection img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.collection-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.collection-info h1 {
+    margin: 0 ;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.collection-info span {
+    font-size: 14px;
+    color: gray;
+}

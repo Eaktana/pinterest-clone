@@ -1,0 +1,11 @@
+.app {
+    width: 100%;
+    display: flex;
+    gap: 16px;
+}
+
+.content {
+    flex: 1;
+    gap: 16px;
+    margin-right: 16px;
+}
